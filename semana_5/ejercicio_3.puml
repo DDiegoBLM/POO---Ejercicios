@@ -1,0 +1,15 @@
+@startuml ejercicio_3
+
+class Estudiante {
+    - nombre: str
+    - edad: int
+    - carrera: str
+    - promedio: float
+    - codigoEstudiante: str
+    + matricular()
+    + calcularPromedio()
+    + retirarCurso()
+    + mostrarInformacion()
+}
+
+@enduml

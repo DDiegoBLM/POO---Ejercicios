@@ -1,0 +1,12 @@
+@startuml ejercicio_2
+
+class Libro {
+    - titulo: str
+    - autor: str
+    - fechaPublicacion: date
+    - genero: str
+    + prestarLibro()
+    + devolverLibro()
+}
+
+@enduml

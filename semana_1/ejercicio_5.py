@@ -1,4 +1,4 @@
-# Le añadimos un 0 decimal a los valore sy comparamos con el ejercicio anterior
+# Le añadimos un 0 decimal a los valores y comparamos con el ejercicio anterior
 a, b, c = 10.0, 100.0, 1000.0 
 
 ejem_a = ((b*b)-(4*a*c)) / (2*a) 

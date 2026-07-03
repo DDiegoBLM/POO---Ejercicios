@@ -1,0 +1,11 @@
+@startuml ejercicio_1
+
+class Esfera {
+    - radio:float
+    + calcularVolumen()
+    + calcularArea()
+    + calcularCircunferencia()
+    + calcularDiametro()
+}
+
+@enduml

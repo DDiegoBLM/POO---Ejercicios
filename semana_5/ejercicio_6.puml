@@ -1,0 +1,11 @@
+@startuml ejercicio_6
+
+class Piramide {
+    - altura: float
+    - lado: float
+    + calcularArea()
+    + calcularVolumen()
+    + calcularApotema()
+}
+
+@enduml

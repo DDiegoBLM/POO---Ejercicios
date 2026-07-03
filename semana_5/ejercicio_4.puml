@@ -1,0 +1,21 @@
+@startuml ejercicio_4
+
+class Punto {
+    + x:float
+    + y:float
+    + constructor(x:float, y:float)
+    + imprimir()
+    + imprimeCuadrante()
+}
+
+@enduml
+
+' Nos piden:
+' 1. El nombre de la clase es Punto.
+' 2. Los atributos y sus características son:
+'    - x: float (público)
+'    - y: float (público)
+' 3. Los métodos y sus características son:
+'     - constructor(x: float, y: float): método público que inicializa los atributos x e y con los valores proporcionados.
+'     - imprimir(): método público que muestra las coordenadas del punto en el formato "(x, y)".
+'     - imprimeCuadrante(): método público que determina e imprime en qué cuadrante se encuentra el punto.

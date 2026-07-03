@@ -1,0 +1,12 @@
+@startuml ejercicio_5
+
+class CuentaBancaria {
+    - nombre: str
+    - saldo: float
+    - tasaInteres: float
+    + aplicaInteres()
+    + deposito(monto: float)
+    + retiro(monto: float)
+}
+
+@enduml
